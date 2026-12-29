@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="430" rx="12" fill="#ffffff"/>
+<g stroke-width="2">
+<rect x="30" y="130" width="220" height="130" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<rect x="390" y="130" width="180" height="130" rx="10" fill="#eff6ff" stroke="#2563eb"/>
+<rect x="730" y="80" width="200" height="230" rx="18" fill="#f0fdf4" stroke="#16a34a"/>
+<rect x="750" y="205" width="160" height="85" rx="8" fill="#ffffff" stroke="#16a34a"/>
+<rect x="390" y="20" width="180" height="50" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-dasharray="6 4"/>
+</g>
+<g fill="none" stroke="#475569" stroke-width="2">
+<path d="M250 195H388" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M570 160H728" marker-end="url(#a)"/>
+<path d="M570 245H748" marker-end="url(#a)"/>
+<path d="M480 70V128" marker-end="url(#a)"/>
+<path d="M800 290V350H110V262" marker-end="url(#a)"/>
+<path d="M190 260V390H860V292" marker-end="url(#a)"/>
+</g>
+<g text-anchor="middle" fill="#0f172a">
+<g font-size="17" font-weight="600"><text x="140" y="172">Your test server</text><text x="480" y="172">ESP32-S3</text><text x="830" y="115">Android phone</text><text x="830" y="235">Companion app</text><text x="480" y="51">Computer</text></g>
+<g font-size="13" fill="#475569"><text x="140" y="197">queues jobs, sends scripts,</text><text x="140" y="215">checks results</text><text x="140" y="240">(not in this repository)</text>
+<text x="480" y="197">firmware/</text><text x="480" y="217">USB touchscreen,</text><text x="480" y="235">keyboard, SN + run ID</text>
+<text x="830" y="138">Pixel 9 in production</text><text x="830" y="160">sees ordinary USB input</text><text x="830" y="255">android/</text><text x="830" y="274">reads SN + run ID</text>
+<text x="319" y="167">Wi-Fi TCP :8765</text><text x="319" y="185">commands, replies</text><text x="649" y="135">USB HID</text><text x="649" y="151">touch, keys</text><text x="649" y="237">SN, run ID</text>
+<text x="575" y="104">USB-UART: flash, set up</text>
+<text x="455" y="343">HTTP: heartbeat with SN, screenshot with run ID</text><text x="525" y="383">HTTP :9010: push a test image</text></g>
+</g></svg>

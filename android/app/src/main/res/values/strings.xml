@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Control</string>
+    <string name="channel_description">Background status of the test device agent</string>
+    <string name="section_receiver">Image receiver</string>
+    <string name="section_photos">Photo permission</string>
+    <string name="section_backend">Test server</string>
+    <string name="section_screenshots">Screenshot upload</string>
+    <string name="section_last_result">Last received image</string>
+    <string name="section_logs">Logs</string>
+    <string name="running">Running on port %1$d</string>
+    <string name="stopped">Stopped (port %1$d)</string>
+    <string name="no_wifi">No Wi-Fi address found</string>
+    <string name="request_permission">Allow</string>
+    <string name="capture">Capture this screen</string>
+    <string name="save">Save</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="clear_logs">Clear logs</string>
+    <string name="copy_logs">Copy logs</string>
+    <string name="logs_copied">Copied %1$d log lines</string>
+    <string name="waiting">Waiting for an image</string>
+    <string name="report_status">Report: %1$s</string>
+    <string name="watching">Watching for screenshots</string>
+    <string name="not_watching">Not watching for screenshots</string>
+    <string name="granted">Allowed</string>
+    <string name="not_granted">Not allowed</string>
+    <string name="capture_not_ready">The screen is not ready to capture</string>
+    <string name="saved">Saved to Photos</string>
+    <string name="save_failed">Could not save: %1$s</string>
+    <string name="start_failed">Could not start: %1$s</string>
+</resources>

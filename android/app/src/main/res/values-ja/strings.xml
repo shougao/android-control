@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Control</string>
+    <string name="channel_description">テスト端末エージェントのバックグラウンド状態</string>
+    <string name="section_receiver">画像の受信</string>
+    <string name="section_photos">写真へのアクセス</string>
+    <string name="section_backend">テストサーバー</string>
+    <string name="section_screenshots">スクリーンショットの送信</string>
+    <string name="section_last_result">最後に受信した画像</string>
+    <string name="section_logs">ログ</string>
+    <string name="running">ポート %1$d で動作中</string>
+    <string name="stopped">停止中（ポート %1$d）</string>
+    <string name="no_wifi">Wi-Fi アドレスが見つかりません</string>
+    <string name="request_permission">許可する</string>
+    <string name="capture">この画面を保存</string>
+    <string name="save">保存</string>
+    <string name="start">開始</string>
+    <string name="stop">停止</string>
+    <string name="clear_logs">ログを消去</string>
+    <string name="copy_logs">ログをコピー</string>
+    <string name="logs_copied">ログを %1$d 行コピーしました</string>
+    <string name="waiting">画像を待っています</string>
+    <string name="report_status">送信状況：%1$s</string>
+    <string name="watching">スクリーンショットを監視中</string>
+    <string name="not_watching">スクリーンショットを監視していません</string>
+    <string name="granted">許可済み</string>
+    <string name="not_granted">未許可</string>
+    <string name="capture_not_ready">画面の準備ができていません</string>
+    <string name="saved">写真に保存しました</string>
+    <string name="save_failed">保存できませんでした：%1$s</string>
+    <string name="start_failed">開始できませんでした：%1$s</string>
+</resources>

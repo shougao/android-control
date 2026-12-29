@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Control</string>
+    <string name="channel_description">测试设备代理的后台状态</string>
+    <string name="section_receiver">图片接收</string>
+    <string name="section_photos">照片权限</string>
+    <string name="section_backend">测试服务端</string>
+    <string name="section_screenshots">截图上传</string>
+    <string name="section_last_result">最近收到的图片</string>
+    <string name="section_logs">日志</string>
+    <string name="running">运行中，端口 %1$d</string>
+    <string name="stopped">已停止（端口 %1$d）</string>
+    <string name="no_wifi">未检测到 Wi-Fi 地址</string>
+    <string name="request_permission">授权</string>
+    <string name="capture">截取本页</string>
+    <string name="save">保存</string>
+    <string name="start">启动</string>
+    <string name="stop">停止</string>
+    <string name="clear_logs">清空日志</string>
+    <string name="copy_logs">复制日志</string>
+    <string name="logs_copied">已复制 %1$d 行日志</string>
+    <string name="waiting">等待接收图片</string>
+    <string name="report_status">上报：%1$s</string>
+    <string name="watching">正在监听截图</string>
+    <string name="not_watching">未监听截图</string>
+    <string name="granted">已授权</string>
+    <string name="not_granted">未授权</string>
+    <string name="capture_not_ready">界面尚未就绪，无法截取</string>
+    <string name="saved">已保存到相册</string>
+    <string name="save_failed">保存失败：%1$s</string>
+    <string name="start_failed">启动失败：%1$s</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Control</string>
+    <string name="channel_description">테스트 기기 에이전트의 백그라운드 상태</string>
+    <string name="section_receiver">이미지 수신</string>
+    <string name="section_photos">사진 권한</string>
+    <string name="section_backend">테스트 서버</string>
+    <string name="section_screenshots">스크린샷 업로드</string>
+    <string name="section_last_result">마지막으로 받은 이미지</string>
+    <string name="section_logs">로그</string>
+    <string name="running">포트 %1$d에서 실행 중</string>
+    <string name="stopped">중지됨(포트 %1$d)</string>
+    <string name="no_wifi">Wi-Fi 주소를 찾을 수 없음</string>
+    <string name="request_permission">허용</string>
+    <string name="capture">이 화면 저장</string>
+    <string name="save">저장</string>
+    <string name="start">시작</string>
+    <string name="stop">중지</string>
+    <string name="clear_logs">로그 지우기</string>
+    <string name="copy_logs">로그 복사</string>
+    <string name="logs_copied">로그 %1$d줄을 복사했습니다</string>
+    <string name="waiting">이미지를 기다리는 중</string>
+    <string name="report_status">보고: %1$s</string>
+    <string name="watching">스크린샷 감시 중</string>
+    <string name="not_watching">스크린샷을 감시하지 않음</string>
+    <string name="granted">허용됨</string>
+    <string name="not_granted">허용되지 않음</string>
+    <string name="capture_not_ready">화면이 아직 준비되지 않았습니다</string>
+    <string name="saved">사진에 저장했습니다</string>
+    <string name="save_failed">저장하지 못했습니다: %1$s</string>
+    <string name="start_failed">시작하지 못했습니다: %1$s</string>
+</resources>

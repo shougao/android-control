@@ -1,0 +1,10 @@
+ping
+config 1080 2424
+home
+delay 1000
+swipe 540 1800 540 600 300
+delay 1000
+setuuid smoke-0001
+screenshot
+delay 2000
+home
