@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs>
+<rect width="960" height="500" rx="12" fill="#ffffff"/>
+<rect x="12" y="14" width="936" height="122" rx="10" fill="#f8fafc"/><rect x="12" y="168" width="936" height="318" rx="10" fill="#eff6ff"/>
+<g font-size="14" font-weight="600" fill="#334155"><text x="30" y="40">Set up once per phone</text><text x="263" y="200">Repeat for every test job</text></g>
+<rect x="30" y="56" width="200" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><g text-anchor="middle"><text x="130.0" y="82" font-size="15" font-weight="600" fill="#0f172a">Flash the ESP32-S3</text><text x="130.0" y="102" font-size="12" fill="#475569">over USB-UART</text></g>
+<rect x="263" y="56" width="200" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><g text-anchor="middle"><text x="363.0" y="82" font-size="15" font-weight="600" fill="#0f172a">Join Wi-Fi</text><text x="363.0" y="102" font-size="12" fill="#475569">wifi_connect</text></g>
+<rect x="497" y="56" width="200" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><g text-anchor="middle"><text x="597.0" y="82" font-size="15" font-weight="600" fill="#0f172a">Install the app</text><text x="597.0" y="102" font-size="12" fill="#475569">enter the server address</text></g>
+<rect x="730" y="56" width="200" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/><g text-anchor="middle"><text x="830.0" y="82" font-size="15" font-weight="600" fill="#0f172a">Plug into the Pixel 9</text><text x="830.0" y="102" font-size="12" fill="#475569">allow USB access</text></g>
+<rect x="30" y="226" width="200" height="62" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/><g text-anchor="middle"><text x="130.0" y="252" font-size="15" font-weight="600" fill="#0f172a">1. Check the heartbeat</text><text x="130.0" y="272" font-size="12" fill="#475569">expected SN is attached</text></g>
+<rect x="263" y="226" width="200" height="62" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/><g text-anchor="middle"><text x="363.0" y="252" font-size="15" font-weight="600" fill="#0f172a">2. Take the next job</text><text x="363.0" y="272" font-size="12" fill="#475569">from your server's queue</text></g>
+<rect x="497" y="226" width="200" height="62" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/><g text-anchor="middle"><text x="597.0" y="252" font-size="15" font-weight="600" fill="#0f172a">3. Push a test image</text><text x="597.0" y="272" font-size="12" fill="#475569">optional, port 9010</text></g>
+<rect x="730" y="226" width="200" height="62" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/><g text-anchor="middle"><text x="830.0" y="252" font-size="15" font-weight="600" fill="#0f172a">4. Send the script</text><text x="830.0" y="272" font-size="12" fill="#475569">line by line, port 8765</text></g>
+<rect x="30" y="380" width="200" height="62" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/><g text-anchor="middle"><text x="130.0" y="406" font-size="15" font-weight="600" fill="#0f172a">8. Go to the home screen</text><text x="130.0" y="426" font-size="12" fill="#475569">ready for the next job</text></g>
+<rect x="263" y="380" width="200" height="62" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/><g text-anchor="middle"><text x="363.0" y="406" font-size="15" font-weight="600" fill="#0f172a">7. Mark pass or fail</text><text x="363.0" y="426" font-size="12" fill="#475569">your server checks the result</text></g>
+<rect x="497" y="380" width="200" height="62" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/><g text-anchor="middle"><text x="597.0" y="406" font-size="15" font-weight="600" fill="#0f172a">6. App uploads the image</text><text x="597.0" y="426" font-size="12" fill="#475569">with the run ID</text></g>
+<rect x="730" y="380" width="200" height="62" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="2"/><g text-anchor="middle"><text x="830.0" y="406" font-size="15" font-weight="600" fill="#0f172a">5. Take a screenshot</text><text x="830.0" y="426" font-size="12" fill="#475569">setuuid, then screenshot</text></g>
+<path d="M230 87H261" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M230 257H261" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M263 411H232" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M463 87H495" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M463 257H495" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M497 411H465" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M697 87H728" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M697 257H728" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M730 411H699" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M830 118V152H130V224" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M830 288V378" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<path d="M130 380V290" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a)"/>
+<text x="142" y="340" font-size="12" fill="#475569">next job</text>
+<text x="818" y="330" font-size="12" fill="#475569" text-anchor="end">all replies ok, or stop at the first err</text><text x="818" y="347" font-size="12" fill="#475569" text-anchor="end">and record the failure</text>
+</svg>

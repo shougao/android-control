@@ -52,30 +52,7 @@ sequenceDiagram
 
 ボード 1 枚とスマートフォン 1 台で 1 つのテストユニットになります。サーバーはユニットごとに次の処理を繰り返します。ジョブの管理と結果の判定はご自身のサーバーで行うもので、このリポジトリには含まれません。
 
-```mermaid
-flowchart TD
-    subgraph Setup["Set up each phone once"]
-        A[Flash the ESP32-S3] --> B[Connect the board to Wi-Fi]
-        B --> C[Install the app and enter the server address]
-        C --> D[Plug the board into the Pixel 9]
-    end
-    D --> E{Heartbeat shows the expected SN?}
-    E -- No --> F[Check cable and USB access] --> E
-    E -- Yes --> G[Server takes the next test job]
-    G --> H[Optional: push a test image to the phone]
-    H --> I[Send the script line by line]
-    I --> J{Every reply ok?}
-    J -- Yes --> K[setuuid, then screenshot]
-    J -- No --> L[Record the failure]
-    L --> K
-    K --> M[App uploads the screenshot with the run ID]
-    M --> N{Server check passes?}
-    N -- Yes --> O[Mark passed]
-    N -- No --> P[Mark failed]
-    O --> Q[Return to the home screen]
-    P --> Q
-    Q --> E
-```
+![本番環境での流れ](docs/assets/production-flow.svg)
 
 ## 必要なもの
 
