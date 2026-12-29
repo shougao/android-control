@@ -19,6 +19,17 @@ Used in production on Pixel 9. It is made for automated and regression testing o
 - A run ID links each screenshot to the test that took it.
 - The app is in English, Chinese, Japanese and Korean.
 
+## No special access on the phone
+
+Touch and key control works as soon as the board is plugged in:
+
+- **No permissions:** nothing to install or allow on the phone.
+- **No accessibility service and no root:** the phone's settings and system stay as they are.
+- **Not affected by screen recording limits:** control does not record or read the screen.
+- **The same in every app:** input arrives as ordinary USB touch and keys, so it does not depend on an app's own restrictions, for example in banking apps.
+
+Two things are different. The companion app, needed only for the SN, screenshot upload and image push, asks for USB, photo and notification access. Screenshots use Android's own function, so apps that block screenshots, as many banking apps do, still block them.
+
 ## How it works
 
 ### Call flow

@@ -19,6 +19,17 @@ Se usa en producción con el Pixel 9. Está pensado para pruebas automatizadas y
 - Un ID de ejecución asocia cada captura con la prueba que la hizo.
 - La aplicación está en inglés, chino, japonés y coreano.
 
+## Sin accesos especiales en el teléfono
+
+El control por toques y teclas funciona en cuanto conectas la placa:
+
+- **Sin permisos:** no hay que instalar ni autorizar nada en el teléfono.
+- **Sin servicio de accesibilidad y sin root:** los ajustes y el sistema del teléfono no cambian.
+- **Sin depender de los límites de grabación de pantalla:** el control no graba ni lee la pantalla.
+- **Igual en todas las aplicaciones:** la entrada llega como toques y teclas USB normales, así que no depende de las restricciones de cada aplicación, por ejemplo las bancarias.
+
+Hay dos excepciones. La aplicación complementaria, necesaria solo para el SN, la subida de capturas y la recepción de imágenes, pide acceso a USB, fotos y notificaciones. Las capturas usan la función propia de Android, así que las aplicaciones que las bloquean, como muchas bancarias, las siguen bloqueando.
+
 ## Cómo funciona
 
 ### Flujo de llamadas

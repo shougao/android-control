@@ -19,6 +19,17 @@ Auf dem Pixel 9 im Produktiveinsatz. Das Projekt ist für automatisierte Tests u
 - Eine Lauf-ID ordnet jeden Screenshot dem zugehörigen Test zu.
 - Die App gibt es auf Englisch, Chinesisch, Japanisch und Koreanisch.
 
+## Kein besonderer Zugriff auf dem Telefon nötig
+
+Die Steuerung per Touch und Tasten funktioniert, sobald das Board angeschlossen ist:
+
+- **Keine Berechtigungen:** Auf dem Telefon muss nichts installiert oder erlaubt werden.
+- **Keine Bedienungshilfen und kein Root:** Einstellungen und System des Telefons bleiben unverändert.
+- **Nicht von Beschränkungen der Bildschirmaufnahme betroffen:** Die Steuerung nimmt den Bildschirm weder auf noch liest sie ihn aus.
+- **In jeder App gleich:** Eingaben kommen als normale USB-Touch- und Tastensignale an und hängen daher nicht von Einschränkungen einzelner Apps ab, etwa bei Banking-Apps.
+
+Zwei Dinge sind anders. Die Begleit-App ist nur für SN, Screenshot-Upload und Bildempfang nötig und fragt nach Zugriff auf USB, Fotos und Benachrichtigungen. Screenshots nutzen die Android-Funktion. Apps, die Screenshots sperren, wie viele Banking-Apps, sperren sie also weiterhin.
+
 ## Funktionsweise
 
 ### Aufrufablauf
